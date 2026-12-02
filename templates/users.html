@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+
+<body class="users">
+    <div class="content">
+        <header>
+            <h2>User Management System</h2>
+            <div class="link">
+                <a href="{{ url_for('log_out') }}">Log out</a>
+            </div>
+        </header>
+
+        <div class="form-wrap">
+            <form action="/users" method="POST" id="user-form">
+                <div>
+                    <label for="name">Name</label> <br>
+                    <input type="text" name="name" id="name" class="b-margin round" placeholder="your name">
+                </div>
+
+                <div>
+                    <label for="email">Email</label> <br>
+                    <input type="email" name="email" id="email" class="b-margin round" placeholder="you@example.com">
+                </div>
+
+                <div>
+                    <label for="age">Age</label> <br>
+                    <input type="number" name="age" id="age" class="b-margin round" placeholder="your age">
+                </div>
+
+                <div>
+                    <label for="sex">Sex</label> <br>
+                    <select name="sex" id="sex" required>
+                        <option value="">Select an option</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div><br>
+
+                <div>
+                    <input type="submit" value="Add" class="sub">
+                </div>
+            </form>
+        </div>
+
+        <div class="tab">
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Number</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Age</th>
+                        <th>Sex</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="users-list">
+                    <!-- JavaScript will put users here -->
+                </tbody>
+
+            </table>
+        </div>
+    </div>
+
+    <footer>&copy LEEF Center. All rights reserved.</footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>

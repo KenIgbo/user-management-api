@@ -1,0 +1,474 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    height: 100%;
+}
+
+body {
+    background: #f3f2f0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: Verdana, Geneva, Tahoma, sans-serif
+}
+
+.content {
+    flex: 1;
+}
+
+header {
+    background: #3c634f;
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    z-index: 1000;
+    color: #fff;
+    padding-bottom: 25px;
+    padding-top: 25px;
+}
+
+header h2 {
+    margin: 0;
+    font-size: 1.8rem;
+    text-shadow: 2px 2px 1px rgb(0, 23, 23);
+    text-transform: uppercase;
+    letter-spacing: 0.05rem;
+    word-spacing: 0.1rem;
+}
+
+.welcome {
+    text-align: center;
+    margin-top: 120px;
+    color: #424040;
+}
+
+.index .link {
+    display: flex;
+    justify-content: center;
+}
+
+.index .link a {
+    text-decoration: none;
+    border: 1px solid black;
+    color: #424040;
+    padding: 2px 5px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.index .link a:hover {
+    color: #fff;
+    background: #3c634f;
+    border-color: #3c634f;
+    transition: 0.5s;
+}
+
+.users .link {
+    position: fixed;
+    top: 30px;
+    right: 50px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+}
+
+.users .link a {
+    text-decoration: none;
+    border:  1px solid #fff;
+    color: #fff;
+    padding: 2px 5px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.users .link a:hover {
+    background: #d53030;
+    border-color: #d53030;
+    transition: 0.5s;
+}
+
+.form-wrap {
+    width: 20%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.login .form-wrap {
+    margin-top: 200px;
+    padding: 40px 20px 40px 20px;
+}
+
+.users .form-wrap {
+    margin-top: 150px;
+    padding: 30px 20px 30px 20px;
+}
+
+.form-wrap div {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.round, select {
+    border-radius: 5px;
+    border: 1px solid #817d7d;
+}
+
+.login .b-margin {
+    margin-bottom: 40px;
+}
+
+.users .b-margin {
+    margin-bottom: 10px;
+}
+
+.form-wrap select, input {
+    width: 100%;
+    height: 30px;
+}
+
+.tab {
+    margin: 100px auto 0 auto;
+    width: 60%;
+}
+
+.sub {
+    background: #3c634f;
+    color: #fff;
+    cursor: pointer;
+    border: 1px solid #3c634f;
+    border-radius: 20px;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.sub:hover {
+    background: #2e4b3c;
+    transition: 0.5s;
+}
+
+input:focus {
+    outline: none;
+    border: 2px solid #3c634f;
+    border-radius: 5px;
+}
+
+select:focus {
+    border: 2px solid #3c634f;
+    border-radius: 5px;
+}
+
+table {
+    width: 100%;
+    border: 2px solid #424040;
+    border-collapse: separate;
+    border-radius: 10px;
+    border-spacing: 0;
+    overflow: hidden;
+}
+
+thead {
+    background: #3c634f;
+    color: #f3f2f0;
+}
+
+th, td {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+tbody tr:nth-child(odd) {
+    background: #f3f2f0;
+}
+
+tbody tr:nth-child(even) {
+    background: #e0dede;
+}
+
+td {
+    text-align: center;
+}
+
+tbody button:first-child {
+    background: #3c634f;
+    color: #fff;
+    margin-right: 5px;
+    border-color: #3c634f;
+    border-radius: 5px;
+    padding: 5px;
+    font-weight: 500;
+}
+
+tbody button:first-child:hover {
+    background: #2e4b3c;
+    cursor: pointer;
+    transition: 0.5s;
+    border-color: #2e4b3c;
+}
+
+tbody button:nth-child(2) {
+    background: #d53030;
+    color: #fff;
+    margin-left: 5px;
+    border-color: #d53030;
+    border-radius: 5px;
+    padding: 5px;
+    font-weight: 500;
+}
+
+tbody button:nth-child(2):hover {
+    background: #a91717;
+    cursor: pointer;
+    transition: 0.5s;
+    background-color: #a91717;
+}
+
+footer {
+    color: #fff;
+    width: 100%;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    text-align: center;
+    background: #353333;
+    margin-top: 100px;
+}
+
+
+
+/*-------------------------------------- MEDIA QUERY---------------------------------*/
+
+@media screen and (max-width: 1450px) {
+    .login .form-wrap,
+    .users .form-wrap {
+        width: 25%;
+    }
+
+    .tab {
+        width: 70%;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .login .b-margin {
+        margin-bottom:25px;
+    }
+
+    .users .form-wrap {
+        width: 30%;
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    header h2  {
+        font-size: 1.5rem;
+    }
+
+    a {
+        font-size: 0.8rem;
+    }
+
+    label {
+        font-size: 0.8rem;
+    }
+
+    th, td {
+        padding-top: 5px;
+        padding-bottom: 5px;
+        font-size: 0.8rem;
+    }
+
+    footer {
+        font-size: 0.9rem;
+    }
+
+    .users .link {
+        right: 30px;
+    }
+
+    .sub {
+        font-size: 0.8rem;
+    }
+
+    tbody button:first-child,
+    tbody button:nth-child(2) {
+        padding: 2px;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .login .form-wrap {
+        width: 33%;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    .login .form-wrap,
+    .users .form-wrap {
+        width: 35%;
+    }
+
+    .tab {
+        width: 80%;
+    }
+
+    .users .link {
+        right: 20px;
+    }
+    
+    a {
+        font-size: 0.7rem;
+    }
+}
+
+@media screen and (max-width: 650px) {
+    .login .form-wrap,
+    .users .form-wrap {
+        width: 40%;
+    }
+
+    .tab {
+        width: 85%;
+    }
+
+    header h2  {
+        font-size: 1.2rem;
+    }
+
+    .welcome {
+        font-size: 0.9rem;
+    }
+
+    label {
+        font-size: 0.7rem;
+    }
+
+    th, td {
+        padding-top: 5px;
+        padding-bottom: 5px;
+        font-size: 0.7rem;
+    }
+
+    input::placeholder {
+        font-size: 0.7rem;
+    }
+
+    select,
+    select option {
+        font-size: 0.7rem;
+    }
+
+    .sub {
+        font-size: 0.75rem;
+    }
+
+    footer {
+        font-size: 0.8rem;
+    }
+}
+
+@media screen and (max-width: 550px) {
+    .login .form-wrap,
+    .users .form-wrap {
+        padding: 20px 10px 20px 10px;
+    }
+
+    .form-wrap select, input {
+        height: 25px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    header h2  {
+        font-size: 1rem;
+    }
+
+    .welcome {
+        font-size: 0.8rem;
+    }
+
+    a {
+        font-size: 0.6rem;
+    }
+
+   .users .b-margin {
+        margin-bottom: 5px;
+    }
+
+    .users .form-wrap {
+        width: 45%;
+    }
+
+    .sub {
+        font-size: 0.7rem;
+    }
+
+    tbody button:first-child,
+    tbody button:nth-child(2) {
+        font-size: 0.7rem;
+    }
+
+    .tab {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    table {
+        min-width: 600px;
+    }
+
+    th, td {
+        white-space: nowrap;
+        padding: 8px;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    header h2  {
+        font-size: 0.8rem;
+    }
+
+    .users .link {
+        right: 10px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .login .b-margin {
+        margin-bottom: 15px;
+    }
+
+    .users .form-wrap {
+        padding-top: 10px;
+    }
+
+    .form-wrap div {
+        width: 90%;
+    }
+
+    header {
+        flex-direction: column;
+    }
+
+    .users .link {
+        position: relative;
+        top: 10px
+    }
+}
+
+@media screen and (max-width: 350px) {
+    .login .form-wrap,
+    .users .form-wrap {
+        width: 60%;
+    }
+}

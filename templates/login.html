@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+
+<body class="login">
+    <div class="content">
+        <header>
+            <h2>User Management System</h2>
+        </header>
+
+        <div class="form-wrap">
+            <form action="/login" method="POST" id="login-form">
+                <div>
+                    <label for="email">Email</label> <br>
+                    <input type="email" name="email" id="email" class="b-margin round" placeholder="you@example.com">
+                </div>
+                <div>
+                    <label for="password">Password</label> <br>
+                    <input type="password" name="password" id="password" class="round" placeholder="your password">
+                </div> <br>
+                <div>
+                    <input type="submit" value="Log in" class="sub">
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer>&copy LEEF Center. All rights reserved.</footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>
