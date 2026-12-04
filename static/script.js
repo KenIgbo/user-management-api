@@ -141,6 +141,7 @@ async function updateUser(userID) {
     const age = prompt("Enter new or current age:").trim();
     if (age === "") {
         alert ("Age cannot be empty");
+        return;
     }
 
     if (age.includes(" ")) {
